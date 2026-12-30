@@ -1,6 +1,6 @@
 cask "studio@beta" do
-  version "0.1.0-beta.117"
-  sha256 "d76e202c1fe80aa7cf843945955218aea397144d07462d499bb3de7c5fd9f5b0"
+  version "0.1.0-beta.118"
+  sha256 "01fc482d74cfeeec7740d9ce7f0b43081afe97bfa384ac0796146e05be8822bd"
 
   url "https://github.com/simplymate/studio/releases/download/desktop-v#{version}/Simplymate-Studio_#{version}_universal.dmg"
   name "Simplymate Studio"
